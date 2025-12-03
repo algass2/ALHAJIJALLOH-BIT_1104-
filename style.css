@@ -1,0 +1,197 @@
+style
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: hsl(143, 86%, 31%);
+    padding:10px 25px;
+    text-align: center;
+}
+.logo {
+    width: 120px;
+    height: auto;
+    display: left;
+    margin:10px auto;
+    text-align: left;
+}
+
+header h1 {
+    color: white;
+}
+
+.auth-buttons {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+.auth-buttons a{
+    text-decoration: none;
+    padding: 10px 18px;
+    margin-left: 10px;
+    border-radius: bold;
+    font-size: 15px;
+}
+
+.btn-login {
+    background: white;
+    color: #074569;
+    border: 2px solid white;
+}
+
+.btn-login:hover {
+    background: #074569;
+    color: white;
+}
+
+.btn-signup{
+   background:hsl(247, 100%, 50%);
+    color: #e4e9eb;
+    border: 2px solid hsl(260, 100%, 50%); 
+}
+
+.btn-signup:hover{
+    background: hsl(133, 100%, 45%);
+    color: white;
+}
+
+
+nav {
+    background: #0f5d88;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #074569;
+    border-radius: 4px;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 30px 0;
+}
+
+.banner {
+    width: 100%;
+    height: 280px;
+    background: url('images/banner.jpg') center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.card {
+   
+    background: white;
+    background: url('images/banner.jpg') cover;
+    padding: 40px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.player-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 4px;
+    border: 1px solid #aaa;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #0a3a5b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #074569;
+}
+
+footer {
+    background-color: #3604da;
+    color: #fff;
+    padding: 2px;
+    text-align: right;
+    
+}
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+    padding: 2em;
+}
+
+.social-icons a.facebook {
+    background: #1877f2;
+}
+
+.social-icons a.instagram {
+    background: #d62976;
+}
+
+.social-icons a.twitter {
+    background: #000;
+}
+
+.social-icons a.youtube {
+    background: #ff0000;
+}
+social-icons a:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+
